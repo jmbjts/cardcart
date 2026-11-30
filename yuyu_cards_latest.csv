@@ -486,6 +486,7 @@ ST33,C,ST33-002,サカズキ,Sakazuki,50 円,https://card.yuyu-tei.jp/opc/100_14
 ST33,C,ST33-003,スモーカー,Smoker,120 円,https://card.yuyu-tei.jp/opc/100_140/st33/10003.jpg
 ST33,L,OP12-040,クザン,Kuzan,120 円,https://card.yuyu-tei.jp/opc/100_140/st33/10006.jpg
 ST34,SR,ST34-001,シャーロット・カタクリ,Charlotte Katakuri,120 円,https://card.yuyu-tei.jp/opc/100_140/st34/10001.jpg
+ST34,SR,ST34-004,シャーロット・リンリン,Charlotte Linlin,320 円,https://card.yuyu-tei.jp/opc/100_140/st34/10004.jpg
 ST34,C,ST34-002,シャーロット・クラッカー,Charlotte Cracker,50 円,https://card.yuyu-tei.jp/opc/100_140/st34/10002.jpg
 ST34,C,ST34-003,シャーロット・ブリュレ,Charlotte Brulee,120 円,https://card.yuyu-tei.jp/opc/100_140/st34/10003.jpg
 ST34,C,ST34-005,タマゴ男爵＆ペコムズ,,50 円,https://card.yuyu-tei.jp/opc/100_140/st34/10005.jpg
@@ -1838,7 +1839,6 @@ OP11,SR,OP11-070,シャーロット・プリン,Charlotte Pudding,320 円,https:
 OP11,SR,OP11-095,モンキー・D・ガープ,Monkey.D.Garp,120 円,https://card.yuyu-tei.jp/opc/100_140/op11/10116.jpg
 OP11,SR,OP11-101,カポネ・ベッジ,"Capone""Gang""Bege",120 円,https://card.yuyu-tei.jp/opc/100_140/op11/10123.jpg
 OP11,P-R,OP11-018,実直拳骨(パラレル),Honesty Impact,"4,980 円",https://card.yuyu-tei.jp/opc/100_140/op11/10023.jpg
-OP11,P-R,OP11-023,アーロン(パラレル),Arlong,580 円,https://card.yuyu-tei.jp/opc/100_140/op11/10031.jpg
 OP11,P-R,OP11-047,ヴィンスモーク・レイジュ(パラレル),Vinsmoke Reiju,780 円,https://card.yuyu-tei.jp/opc/100_140/op11/10059.jpg
 OP11,P-R,OP11-080,ギア2(パラレル),Gear Two,"39,800 円",https://card.yuyu-tei.jp/opc/100_140/op11/10099.jpg
 OP11,P-R,OP11-084,クザン(パラレル),Kuzan,780 円,https://card.yuyu-tei.jp/opc/100_140/op11/10104.jpg
@@ -1975,7 +1975,6 @@ OP12,P-R,OP12-031,たしぎ(パラレル),Tashigi,980 円,https://card.yuyu-tei.
 OP12,P-R,OP12-037,鬼気 九刀流 阿修羅 抜剣 亡者戯(パラレル),Demon Aura Nine Sword Style Asura Blades Drawn Dead Man's Game,"24,800 円",https://card.yuyu-tei.jp/opc/100_140/op12/10046.jpg
 OP12,P-R,OP12-043,クザン(パラレル),Kuzan,"1,480 円",https://card.yuyu-tei.jp/opc/100_140/op12/10055.jpg
 OP12,P-R,OP12-060,牛肉バースト(パラレル),Boeuf Burst,"9,980 円",https://card.yuyu-tei.jp/opc/100_140/op12/10074.jpg
-OP12,P-R,OP12-070,サンジ(パラレル),Sanji,980 円,https://card.yuyu-tei.jp/opc/100_140/op12/10087.jpg
 OP12,P-R,OP12-086,コアラ(パラレル),Koala,780 円,https://card.yuyu-tei.jp/opc/100_140/op12/10106.jpg
 OP12,P-R,OP12-108,ドンキホーテ・ロシナンテ(パラレル),Donquixote Rosinante,980 円,https://card.yuyu-tei.jp/opc/100_140/op12/10132.jpg
 OP12,R,OP12-008,シャンクス,Shanks,120 円,https://card.yuyu-tei.jp/opc/100_140/op12/10009.jpg
@@ -2380,6 +2379,7 @@ OP15,SEC,OP15-118,エネル,Enel,780 円,https://card.yuyu-tei.jp/opc/100_140/op
 OP15,SEC,OP15-119,モンキー・D・ルフィ,Monkey.D.Luffy,320 円,https://card.yuyu-tei.jp/opc/100_140/op15/10145.jpg
 OP15,P-SR,OP15-032,ブルック(パラレル),Brook,"1,480 円",https://card.yuyu-tei.jp/opc/100_140/op15/10040.jpg
 OP15,P-SR,OP15-046,サボ(パラレル),Sabo,980 円,https://card.yuyu-tei.jp/opc/100_140/op15/10056.jpg
+OP15,P-SR,OP15-053,レベッカ(パラレル),Rebecca,"1,280 円",https://card.yuyu-tei.jp/opc/100_140/op15/10065.jpg
 OP15,P-SR,OP15-078,万雷(パラレル),Mamaragan,"4,980 円",https://card.yuyu-tei.jp/opc/100_140/op15/10095.jpg
 OP15,P-SR,OP15-086,ナミ(パラレル),Nami,"14,800 円",https://card.yuyu-tei.jp/opc/100_140/op15/10104.jpg
 OP15,P-SR,OP15-113,ロロノア・ゾロ(パラレル),Roronoa Zoro,"1,980 円",https://card.yuyu-tei.jp/opc/100_140/op15/10135.jpg
@@ -2402,6 +2402,7 @@ OP15,R,OP15-067,シュラ,Shura,120 円,https://card.yuyu-tei.jp/opc/100_140/op1
 OP15,R,OP15-077,雷龍,Lightning Dragon,120 円,https://card.yuyu-tei.jp/opc/100_140/op15/10092.jpg
 OP15,R,OP15-085,トニートニー・チョッパー,Tony Tony.Chopper,120 円,https://card.yuyu-tei.jp/opc/100_140/op15/10102.jpg
 OP15,R,OP15-088,パイレーツドッキング6,Pirates Docking Six,500 円,https://card.yuyu-tei.jp/opc/100_140/op15/10106.jpg
+OP15,R,OP15-092,モンキー・D・ルフィ,Monkey.D.Luffy,120 円,https://card.yuyu-tei.jp/opc/100_140/op15/10110.jpg
 OP15,R,OP15-109,ニコ・ロビン,Nico Robin,120 円,https://card.yuyu-tei.jp/opc/100_140/op15/10129.jpg
 OP15,R,OP15-116,ゴムゴムの黄金回転弾,Gum-Gum Golden Rifle,120 円,https://card.yuyu-tei.jp/opc/100_140/op15/10139.jpg
 OP15,UC,OP15-006,キャベンディッシュ,Cavendish,80 円,https://card.yuyu-tei.jp/opc/100_140/op15/10009.jpg
@@ -2479,6 +2480,7 @@ OP15,C,OP15-111,モンブラン・ノーランド,Mont Blanc Noland,50 円,https
 OP15,C,OP15-112,ラキ,Raki,50 円,https://card.yuyu-tei.jp/opc/100_140/op15/10133.jpg
 OP15,C,OP15-115,衝撃貝,Impact Dial,50 円,https://card.yuyu-tei.jp/opc/100_140/op15/10138.jpg
 OP15,P-L,OP15-002,ルーシー(パラレル),Lucy,"1,980 円",https://card.yuyu-tei.jp/opc/100_140/op15/10004.jpg
+OP15,P-L,OP15-022,ブルック(パラレル),Brook,"2,480 円",https://card.yuyu-tei.jp/opc/100_140/op15/10028.jpg
 OP15,P-L,OP15-039,レベッカ(パラレル),Rebecca,"1,280 円",https://card.yuyu-tei.jp/opc/100_140/op15/10048.jpg
 OP15,P-L,OP15-058,エネル(パラレル),Enel,"2,980 円",https://card.yuyu-tei.jp/opc/100_140/op15/10071.jpg
 OP15,P-L,OP15-098,モンキー・D・ルフィ(パラレル),Monkey.D.Luffy,"3,980 円",https://card.yuyu-tei.jp/opc/100_140/op15/10118.jpg
@@ -2864,6 +2866,7 @@ EB02,P-SEC,EB02-061,モンキー・D・ルフィ(パラレル),Monkey.D.Luffy,"2
 EB02,P-SEC,EB02-061,モンキー・D・ルフィ(パラレル)(スーパーパラレル),Monkey.D.Luffy,"398,000 円",https://card.yuyu-tei.jp/opc/100_140/eb02/10079.jpg
 EB02,SEC,EB02-061,モンキー・D・ルフィ,Monkey.D.Luffy,500 円,https://card.yuyu-tei.jp/opc/100_140/eb02/10077.jpg
 EB02,P-SR,EB02-006,ヤマト(パラレル),Yamato,"1,280 円",https://card.yuyu-tei.jp/opc/100_140/eb02/10008.jpg
+EB02,P-SR,EB02-015,ジュエリー・ボニー(パラレル),Jewelry Bonney,780 円,https://card.yuyu-tei.jp/opc/100_140/eb02/10020.jpg
 EB02,P-SR,EB02-026,ネフェルタリ・ビビ(パラレル),Nefeltari Vivi,"1,480 円",https://card.yuyu-tei.jp/opc/100_140/eb02/10034.jpg
 EB02,P-SR,EB02-035,サンジ&プリン(パラレル),Sanji & Pudding,"1,780 円",https://card.yuyu-tei.jp/opc/100_140/eb02/10044.jpg
 EB02,P-SR,EB02-052,エネル(パラレル),Enel,"1,280 円",https://card.yuyu-tei.jp/opc/100_140/eb02/10066.jpg
